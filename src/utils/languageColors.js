@@ -1,0 +1,36 @@
+// src/utils/languageColors.js
+
+const languageColors = {
+  JavaScript:  "#f1e05a",
+  TypeScript:  "#3178c6",
+  Python:      "#3572A5",
+  Java:        "#b07219",
+  "C++":       "#f34b7d",
+  C:           "#555555",
+  "C#":        "#178600",
+  Ruby:        "#701516",
+  Go:          "#00ADD8",
+  Rust:        "#dea584",
+  Swift:       "#F05138",
+  Kotlin:      "#A97BFF",
+  PHP:         "#4F5D95",
+  HTML:        "#e34c26",
+  CSS:         "#563d7c",
+  Shell:       "#89e051",
+  Dart:        "#00B4AB",
+  Scala:       "#c22d40",
+  R:           "#198CE7",
+  MATLAB:      "#e16737",
+  Vue:         "#41b883",
+  Svelte:      "#ff3e00",
+  Elixir:      "#6e4a7e",
+  Haskell:     "#5e5086",
+  Lua:         "#000080",
+  Perl:        "#0298c3",
+  Assembly:    "#6E4C13",
+  Jupyter:     "#DA5B0B",
+  PowerShell:  "#012456",
+  Dockerfile:  "#384d54",
+};
+
+export default languageColors;
